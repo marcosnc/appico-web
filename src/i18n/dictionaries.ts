@@ -96,6 +96,7 @@ export interface Dictionary {
     contact: string;
     rights: string;
     emailPlaceholder: string;
+    phonePlaceholder: string;
   };
   businessLines: BusinessLineContent[];
 }
@@ -535,7 +536,8 @@ const es: Dictionary = {
     navigation: 'Navegación',
     contact: 'Contacto',
     rights: 'Todos los derechos reservados.',
-    emailPlaceholder: 'marcosnc@gmail.com',
+    emailPlaceholder: 'marcos@appico.net',
+    phonePlaceholder: '+54 9 11 5863 0778',
   },
   businessLines: businessLinesEs,
 };
@@ -619,7 +621,8 @@ const en: Dictionary = {
     navigation: 'Navigation',
     contact: 'Contact',
     rights: 'All rights reserved.',
-    emailPlaceholder: 'marcosnc@gmail.com',
+    emailPlaceholder: 'marcos@appico.net',
+    phonePlaceholder: '+54 9 11 5863 0778',
   },
   businessLines: businessLinesEn,
 };
