@@ -1,0 +1,48 @@
+---
+import type { Locale } from '../i18n/config';
+import { getDictionary } from '../i18n/dictionaries';
+
+interface Props {
+  locale: Locale;
+  /** `inverse` for the dark footer; `default` for page content. */
+  tone?: 'inverse' | 'default';
+}
+
+const { locale, tone = 'default' } = Astro.props;
+const dict = getDictionary(locale);
+
+const file =
+  locale === 'es'
+    ? { href: '/pdf/Appico_Presentacion.pdf', name: 'Appico_Presentacion.pdf' }
+    : { href: '/pdf/Appico_Presentation.pdf', name: 'Appico_Presentation.pdf' };
+
+const className =
+  tone === 'inverse'
+    ? 'inline-flex items-center gap-2 text-sm text-on-inverse/80 transition-colors hover:text-brand-cyan'
+    : 'inline-flex items-center gap-2 text-sm font-medium text-brand-teal underline-offset-4 transition-colors hover:text-brand-navy hover:underline';
+---
+
+<a href={file.href} download={file.name} class={className}>
+  <svg
+    width="16"
+    height="16"
+    viewBox="0 0 24 24"
+    fill="none"
+    aria-hidden="true"
+    class="shrink-0"
+  >
+    <path
+      d="M12 3v12m0 0l-4-4m4 4l4-4"
+      stroke="currentColor"
+      stroke-width="2"
+      stroke-linecap="round"
+      stroke-linejoin="round"></path>
+    <path
+      d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"
+      stroke="currentColor"
+      stroke-width="2"
+      stroke-linecap="round"
+      stroke-linejoin="round"></path>
+  </svg>
+  {dict.presentation.label}
+</a>

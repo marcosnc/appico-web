@@ -98,6 +98,10 @@ export interface Dictionary {
     emailPlaceholder: string;
     phonePlaceholder: string;
   };
+  presentation: {
+    label: string;
+    hint: string;
+  };
   businessLines: BusinessLineContent[];
 }
 
@@ -539,6 +543,10 @@ const es: Dictionary = {
     emailPlaceholder: 'marcos@appico.net',
     phonePlaceholder: '+54 9 11 5863 0778',
   },
+  presentation: {
+    label: 'Presentación de servicios (PDF)',
+    hint: 'Si preferís un resumen para leer o reenviar, está en PDF.',
+  },
   businessLines: businessLinesEs,
 };
 
@@ -623,6 +631,10 @@ const en: Dictionary = {
     rights: 'All rights reserved.',
     emailPlaceholder: 'marcos@appico.net',
     phonePlaceholder: '+54 9 11 5863 0778',
+  },
+  presentation: {
+    label: 'Services presentation (PDF)',
+    hint: 'If you want a short overview to read or forward, it is in PDF.',
   },
   businessLines: businessLinesEn,
 };

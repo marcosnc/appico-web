@@ -3,6 +3,7 @@ import type { Locale } from '../../i18n/config';
 import { getDictionary } from '../../i18n/dictionaries';
 import { getLocalizedPath } from '../../i18n/paths';
 import LabBranch from '../LabBranch.astro';
+import PresentationDownload from '../PresentationDownload.astro';
 
 interface Props {
   locale: Locale;
@@ -74,4 +75,8 @@ const contactHref = getLocalizedPath(locale, 'contact');
   >
     {dict.about.ctaLabel}
   </a>
+  <p class="mt-8 max-w-xl text-sm text-ink-muted">{dict.presentation.hint}</p>
+  <div class="mt-2">
+    <PresentationDownload locale={locale} />
+  </div>
 </section>

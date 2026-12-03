@@ -2,6 +2,7 @@
 import type { Locale } from '../i18n/config';
 import { getDictionary } from '../i18n/dictionaries';
 import { getLocalizedPath } from '../i18n/paths';
+import PresentationDownload from './PresentationDownload.astro';
 
 interface Props {
   locale: Locale;
@@ -37,6 +38,7 @@ const whatsappHref = `https://wa.me/${dict.footer.phonePlaceholder.replace(/\D/g
         <span class="font-display text-lg font-semibold text-on-inverse">Appico</span>
       </a>
       <p class="max-w-xs text-sm text-on-inverse/70">{dict.footer.tagline}</p>
+      <PresentationDownload locale={locale} tone="inverse" />
     </div>
 
     <div>
