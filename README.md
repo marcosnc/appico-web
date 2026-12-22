@@ -31,6 +31,6 @@ La access key vive en `PUBLIC_WEB3FORMS_ACCESS_KEY` (ver `.env.example`). Es pú
 | `/` | `/en/` |
 | `/nosotros` | `/en/about` |
 | `/contacto` | `/en/contact` |
-| `/synapse` … `/chain` | `/en/synapse` … `/en/chain` |
+| `/synapse` … `/flow` | `/en/synapse` … `/en/flow` |
 
 Copy y meta viven en `src/i18n/dictionaries.ts`.

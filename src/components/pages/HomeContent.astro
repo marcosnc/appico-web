@@ -62,7 +62,7 @@ const contactHref = getLocalizedPath(locale, 'contact');
     <div class="order-1 flex justify-center lg:order-2 lg:justify-end">
       <LabBranch
         variant="hero"
-        label={locale === 'es' ? 'Appico Evolving Labs — cinco líneas' : 'Appico Evolving Labs — five lines'}
+        label={locale === 'es' ? 'Appico Evolving Labs — cuatro líneas' : 'Appico Evolving Labs — four lines'}
       />
     </div>
   </div>
@@ -79,7 +79,7 @@ const contactHref = getLocalizedPath(locale, 'contact');
       {dict.home.linesHeading}
     </h2>
     <p class="mt-3 max-w-2xl text-ink-muted">{dict.home.linesLead}</p>
-    <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    <div class="mt-10 grid gap-4 sm:grid-cols-2">
       {
         dict.businessLines.map((line) => (
           <BusinessLineCard line={line} locale={locale} ctaLabel={dict.home.lineCta} />

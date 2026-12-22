@@ -12,15 +12,13 @@ export type BusinessLineSlug =
   | 'synapse'
   | 'mind'
   | 'sense'
-  | 'flow'
-  | 'chain';
+  | 'flow';
 
 const businessLineSlugs: BusinessLineSlug[] = [
   'synapse',
   'mind',
   'sense',
   'flow',
-  'chain',
 ];
 
 export function getLocaleFromUrl(url: URL): Locale {

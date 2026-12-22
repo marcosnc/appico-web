@@ -109,7 +109,7 @@ const businessLinesEs: BusinessLineContent[] = [
   {
     slug: 'synapse',
     name: 'Synapse',
-    focus: 'Integración de sistemas existentes, dentro o fuera de la empresa.',
+    focus: 'Integración segura de sistemas existentes, dentro o fuera de la empresa.',
     cardExamples: [
       'Conectar APIs externas a tus procesos',
       'Eliminar sincronizaciones manuales entre sistemas internos',
@@ -119,7 +119,7 @@ const businessLinesEs: BusinessLineContent[] = [
       'Synapse conecta sistemas existentes entre sí: APIs externas, interconexión interna y exposición de datos a proveedores o clientes.',
     heroTitle: 'Sistemas que hablan entre sí',
     lead:
-      'Synapse resuelve la integración entre software que ya tenés en marcha. Para equipos que necesitan datos fluyendo entre sistemas internos, proveedores o clientes — sin depender de procesos manuales ni de rehacer todo desde cero.',
+      'Synapse resuelve la integración entre software que ya tenés en marcha. Para equipos que necesitan datos fluyendo entre sistemas internos, proveedores o clientes — sin depender de procesos manuales ni de rehacer todo desde cero. Cada integración se hace de forma segura: accesos controlados y datos protegidos en tránsito.',
     useCasesHeading: 'Casos típicos',
     useCases: [
       {
@@ -137,6 +137,11 @@ const businessLinesEs: BusinessLineContent[] = [
         body:
           'Abrimos visibilidad controlada a proveedores o clientes que hoy no ven lo que necesitan, sin exponer más de lo debido.',
       },
+      {
+        title: 'Integraciones seguras',
+        body:
+          'Autenticación, permisos mínimos y cifrado en cada conexión, para que integrar no abra una puerta nueva.',
+      },
     ],
     ctaLabel: 'Hablemos de Synapse',
     accent: 'cyan',
@@ -144,7 +149,7 @@ const businessLinesEs: BusinessLineContent[] = [
   {
     slug: 'mind',
     name: 'Mind',
-    focus: 'IA aplicada al análisis de datos y a nuevos servicios.',
+    focus: 'IA aplicada al análisis de datos y a nuevos servicios, con datos protegidos.',
     cardExamples: [
       'Detectar patrones no evidentes en tus datos',
       'Automatizar atención y decisiones complejas',
@@ -154,7 +159,7 @@ const businessLinesEs: BusinessLineContent[] = [
       'Mind aplica IA al análisis de datos y a nuevos servicios: patrones ocultos, bots de atención y automatización de decisiones complejas.',
     heroTitle: 'Inteligencia aplicada a lo que ya medís',
     lead:
-      'Mind usa técnicas de IA para analizar datos e implementar servicios nuevos. Pensado para organizaciones que tienen información — o quieren automatizar atención y decisiones — y necesitan resultados accionables, no demos genéricos.',
+      'Mind usa técnicas de IA para analizar datos e implementar servicios nuevos. Pensado para organizaciones que tienen información — o quieren automatizar atención y decisiones — y necesitan resultados accionables, no demos genéricos. Los datos quedan protegidos y los accesos definidos, también cuando la IA se conecta a tus sistemas.',
     useCasesHeading: 'Casos típicos',
     useCases: [
       {
@@ -172,6 +177,11 @@ const businessLinesEs: BusinessLineContent[] = [
         body:
           'Diseñamos automatizaciones donde la decisión no es una regla simple: combina datos, criterios de negocio y validaciones.',
       },
+      {
+        title: 'IA con datos protegidos',
+        body:
+          'Definimos qué datos puede ver y qué acciones puede hacer cada asistente o automatización, con registro de lo que hace.',
+      },
     ],
     ctaLabel: 'Hablemos de Mind',
     accent: 'teal',
@@ -179,7 +189,7 @@ const businessLinesEs: BusinessLineContent[] = [
   {
     slug: 'sense',
     name: 'Sense',
-    focus: 'Domótica e integración con procesos físicos y líneas de producción.',
+    focus: 'Domótica e integración segura con procesos físicos y líneas de producción.',
     cardExamples: [
       'Paletización de múltiples líneas',
       'Decisiones en tiempo real desde sensores',
@@ -189,7 +199,7 @@ const businessLinesEs: BusinessLineContent[] = [
       'Sense integra software con el mundo físico: paletización, lectura de sensores en tiempo real y automatización de procesos productivos.',
     heroTitle: 'Software que escucha el mundo físico',
     lead:
-      'Sense conecta domótica y sistemas de software con procesos físicos y líneas de producción. Para plantas y operaciones donde el dato nace en un sensor o en una línea — y tiene que disparar una acción a tiempo.',
+      'Sense conecta domótica y sistemas de software con procesos físicos y líneas de producción. Para plantas y operaciones donde el dato nace en un sensor o en una línea — y tiene que disparar una acción a tiempo. Los equipos conectados quedan protegidos desde el diseño.',
     useCasesHeading: 'Casos típicos',
     useCases: [
       {
@@ -207,6 +217,11 @@ const businessLinesEs: BusinessLineContent[] = [
         body:
           'Automatizamos tramos del proceso productivo donde hoy hay intervención manual repetitiva o frágil.',
       },
+      {
+        title: 'Equipos conectados de forma segura',
+        body:
+          'Protegemos sensores, PLC y redes de planta para que conectar la producción no la exponga a accesos indebidos.',
+      },
     ],
     ctaLabel: 'Hablemos de Sense',
     accent: 'mint',
@@ -214,7 +229,7 @@ const businessLinesEs: BusinessLineContent[] = [
   {
     slug: 'flow',
     name: 'Flow',
-    focus: 'Flujos de trabajo estratégicos y reducción de fricciones.',
+    focus: 'Flujos de trabajo estratégicos, sin fricciones ni accesos de más.',
     cardExamples: [
       'Reducir errores humanos en flujos críticos',
       'Métricas y flujos óptimos para negocios nuevos',
@@ -224,7 +239,7 @@ const businessLinesEs: BusinessLineContent[] = [
       'Flow analiza y mejora flujos de trabajo: menos errores humanos, métricas claras y definición de flujos óptimos para negocios nuevos.',
     heroTitle: 'Flujos con menos fricción',
     lead:
-      'Flow analiza flujos de trabajo estratégicos y reduce fricciones — humanas y automatizadas. Para equipos que necesitan operar con menos errores, ver qué está pasando y diseñar el flujo correcto desde el día uno.',
+      'Flow analiza flujos de trabajo estratégicos y reduce fricciones — humanas y automatizadas. Para equipos que necesitan operar con menos errores, ver qué está pasando y diseñar el flujo correcto desde el día uno. También detectamos dónde un flujo expone datos o accesos de más.',
     useCasesHeading: 'Casos típicos',
     useCases: [
       {
@@ -242,44 +257,14 @@ const businessLinesEs: BusinessLineContent[] = [
         body:
           'Definimos el flujo de trabajo óptimo cuando el negocio recién arranca, antes de consolidar hábitos difíciles de deshacer.',
       },
+      {
+        title: 'Controles de acceso en cada paso',
+        body:
+          'Revisamos quién puede ver o modificar qué en cada etapa del flujo, y cerramos los accesos que sobran.',
+      },
     ],
     ctaLabel: 'Hablemos de Flow',
     accent: 'navy',
-  },
-  {
-    slug: 'chain',
-    name: 'Chain',
-    focus: 'Blockchain aplicado a negocios específicos.',
-    cardExamples: [
-      'Tokenización de activos',
-      'Datos críticos inmutables y confianza multi-actor',
-    ],
-    metaTitle: 'Chain — Blockchain aplicado | Appico',
-    metaDescription:
-      'Chain aplica blockchain a casos de negocio concretos: tokenización, almacenamiento inmutable y confianza entre múltiples actores.',
-    heroTitle: 'Confianza verificable entre actores',
-    lead:
-      'Chain usa tecnologías blockchain cuando el negocio lo necesita de verdad: activos tokenizados, registros que no se pueden alterar a gusto, o varios actores que tienen que confiar en la misma verdad. No es blockchain por moda — es blockchain con un caso.',
-    useCasesHeading: 'Casos típicos',
-    useCases: [
-      {
-        title: 'Tokenización de activos',
-        body:
-          'Modelamos y implementamos la tokenización de activos cuando aporta liquidez, trazabilidad o nuevas formas de participación.',
-      },
-      {
-        title: 'Almacenamiento inmutable de datos críticos',
-        body:
-          'Guardamos datos críticos de forma inmutable cuando la integridad del registro es parte del producto o del cumplimiento.',
-      },
-      {
-        title: 'Confianza entre múltiples actores',
-        body:
-          'Diseñamos esquemas donde varios actores comparten un registro confiable sin depender de un único intermediario opaco.',
-      },
-    ],
-    ctaLabel: 'Hablemos de Chain',
-    accent: 'ink',
   },
 ];
 
@@ -287,7 +272,7 @@ const businessLinesEn: BusinessLineContent[] = [
   {
     slug: 'synapse',
     name: 'Synapse',
-    focus: 'Integration of existing systems, inside or outside the company.',
+    focus: 'Secure integration of existing systems, inside or outside the company.',
     cardExamples: [
       'Connect external APIs to your processes',
       'Replace manual sync between internal systems',
@@ -297,7 +282,7 @@ const businessLinesEn: BusinessLineContent[] = [
       'Synapse connects existing systems: external APIs, internal interconnection, and controlled data exposure to suppliers or customers.',
     heroTitle: 'Systems that talk to each other',
     lead:
-      'Synapse integrates software you already run. Built for teams that need data flowing between internal systems, suppliers, or customers — without manual sync or rebuilding everything from scratch.',
+      'Synapse integrates software you already run. Built for teams that need data flowing between internal systems, suppliers, or customers — without manual sync or rebuilding everything from scratch. Every integration is built securely: controlled access and data protected in transit.',
     useCasesHeading: 'Typical use cases',
     useCases: [
       {
@@ -315,6 +300,11 @@ const businessLinesEn: BusinessLineContent[] = [
         body:
           'We open controlled visibility to suppliers or customers who currently lack it — without exposing more than they should see.',
       },
+      {
+        title: 'Secure integrations',
+        body:
+          'Authentication, least-privilege permissions and encryption on every connection, so integrating never opens a new door.',
+      },
     ],
     ctaLabel: 'Talk about Synapse',
     accent: 'cyan',
@@ -322,7 +312,7 @@ const businessLinesEn: BusinessLineContent[] = [
   {
     slug: 'mind',
     name: 'Mind',
-    focus: 'AI applied to data analysis and new services.',
+    focus: 'AI applied to data analysis and new services, with protected data.',
     cardExamples: [
       'Surface non-obvious patterns in your data',
       'Automate support and complex decisions',
@@ -332,7 +322,7 @@ const businessLinesEn: BusinessLineContent[] = [
       'Mind applies AI to data analysis and new services: hidden patterns, customer-support bots, and automation of complex decisions.',
     heroTitle: 'Intelligence applied to what you already measure',
     lead:
-      'Mind uses AI techniques to analyze data and ship new services. For organizations that have information — or want to automate support and decisions — and need actionable outcomes, not generic demos.',
+      'Mind uses AI techniques to analyze data and ship new services. For organizations that have information — or want to automate support and decisions — and need actionable outcomes, not generic demos. Data stays protected and access stays defined, including when AI connects to your systems.',
     useCasesHeading: 'Typical use cases',
     useCases: [
       {
@@ -350,6 +340,11 @@ const businessLinesEn: BusinessLineContent[] = [
         body:
           'We design automation where the decision is not a simple rule: it combines data, business criteria, and validations.',
       },
+      {
+        title: 'AI with protected data',
+        body:
+          'We define what data each assistant or automation can see and what it can do, with a log of its actions.',
+      },
     ],
     ctaLabel: 'Talk about Mind',
     accent: 'teal',
@@ -357,7 +352,7 @@ const businessLinesEn: BusinessLineContent[] = [
   {
     slug: 'sense',
     name: 'Sense',
-    focus: 'Home automation and integration with physical processes and production lines.',
+    focus: 'Home automation and secure integration with physical processes and production lines.',
     cardExamples: [
       'Palletizing across multiple lines',
       'Real-time decisions from sensor readings',
@@ -367,7 +362,7 @@ const businessLinesEn: BusinessLineContent[] = [
       'Sense bridges software and the physical world: palletizing, real-time sensor-driven decisions, and production-process automation.',
     heroTitle: 'Software that listens to the physical world',
     lead:
-      'Sense connects home automation and software systems to physical processes and production lines. For plants and operations where data starts at a sensor or a line — and must trigger action on time.',
+      'Sense connects home automation and software systems to physical processes and production lines. For plants and operations where data starts at a sensor or a line — and must trigger action on time. Connected equipment is secured by design.',
     useCasesHeading: 'Typical use cases',
     useCases: [
       {
@@ -385,6 +380,11 @@ const businessLinesEn: BusinessLineContent[] = [
         body:
           'We automate stretches of the production process where work is still repetitive or fragile manual intervention.',
       },
+      {
+        title: 'Securely connected equipment',
+        body:
+          'We protect sensors, PLCs and plant networks so connecting production does not expose it to unwanted access.',
+      },
     ],
     ctaLabel: 'Talk about Sense',
     accent: 'mint',
@@ -392,7 +392,7 @@ const businessLinesEn: BusinessLineContent[] = [
   {
     slug: 'flow',
     name: 'Flow',
-    focus: 'Strategic workflow analysis and friction reduction.',
+    focus: 'Strategic workflow analysis, less friction and no excess access.',
     cardExamples: [
       'Reduce human error in critical flows',
       'Metrics and optimal flows for new businesses',
@@ -402,7 +402,7 @@ const businessLinesEn: BusinessLineContent[] = [
       'Flow analyzes and improves workflows: fewer human errors, clear metrics, and optimal flow design for new businesses.',
     heroTitle: 'Workflows with less friction',
     lead:
-      'Flow analyzes strategic workflows and reduces friction — human and automated. For teams that need fewer errors, visibility into what is happening, and the right flow from day one.',
+      'Flow analyzes strategic workflows and reduces friction — human and automated. For teams that need fewer errors, visibility into what is happening, and the right flow from day one. We also spot where a workflow exposes more data or access than it should.',
     useCasesHeading: 'Typical use cases',
     useCases: [
       {
@@ -420,44 +420,14 @@ const businessLinesEn: BusinessLineContent[] = [
         body:
           'We define the optimal workflow when a business is just starting — before hard-to-undo habits set in.',
       },
+      {
+        title: 'Access controls at every step',
+        body:
+          'We review who can see or change what at each stage of the flow, and close the access that is not needed.',
+      },
     ],
     ctaLabel: 'Talk about Flow',
     accent: 'navy',
-  },
-  {
-    slug: 'chain',
-    name: 'Chain',
-    focus: 'Blockchain applied to specific business cases.',
-    cardExamples: [
-      'Asset tokenization',
-      'Immutable critical data and multi-party trust',
-    ],
-    metaTitle: 'Chain — Applied blockchain | Appico',
-    metaDescription:
-      'Chain applies blockchain to concrete business needs: tokenization, immutable storage, and trust among multiple parties.',
-    heroTitle: 'Verifiable trust among parties',
-    lead:
-      'Chain uses blockchain when the business truly needs it: tokenized assets, records that cannot be quietly altered, or multiple parties that must share the same truth. Not blockchain for fashion — blockchain with a case.',
-    useCasesHeading: 'Typical use cases',
-    useCases: [
-      {
-        title: 'Asset tokenization',
-        body:
-          'We model and implement asset tokenization when it adds liquidity, traceability, or new forms of participation.',
-      },
-      {
-        title: 'Immutable storage of critical data',
-        body:
-          'We store critical data immutably when record integrity is part of the product or of compliance.',
-      },
-      {
-        title: 'Trust among multiple parties',
-        body:
-          'We design setups where several parties share a trustworthy record without relying on a single opaque intermediary.',
-      },
-    ],
-    ctaLabel: 'Talk about Chain',
-    accent: 'ink',
   },
 ];
 
@@ -465,7 +435,7 @@ const es: Dictionary = {
   meta: {
     siteName: 'Appico',
     defaultDescription:
-      'Appico es Evolving Labs: software a medida en integración, IA, procesos físicos, flujos de trabajo y blockchain.',
+      'Appico es Evolving Labs: software a medida y seguro en integración, IA, procesos físicos y flujos de trabajo.',
   },
   nav: {
     home: 'Inicio',
@@ -481,42 +451,42 @@ const es: Dictionary = {
   home: {
     metaTitle: 'Appico — Evolving Labs',
     metaDescription:
-      'Consultora de software a medida. Cinco líneas: Synapse, Mind, Sense, Flow y Chain. Evolving Labs.',
+      'Consultora de software a medida. Cuatro líneas: Synapse, Mind, Sense y Flow, con seguridad en todas. Evolving Labs.',
     brand: 'Appico',
     tagline: 'Evolving Labs',
     lead:
       'Laboratorio de software a medida. Evolucionamos soluciones para distintos tipos de negocio — no fabricamos proyectos genéricos.',
     ctaPrimary: 'Contactanos',
     ctaSecondary: 'Ver líneas',
-    linesHeading: 'Cinco líneas, un laboratorio',
+    linesHeading: 'Cuatro líneas, un laboratorio',
     linesLead:
-      'Cada línea tiene su foco. Todas comparten la misma forma de trabajar: entender el problema y construir lo que hace falta.',
+      'Cada línea tiene su foco. Todas comparten la misma forma de trabajar: entender el problema y construir lo que hace falta, de forma segura.',
     lineCta: 'Ver más',
     closingHeading: 'Contanos qué necesitás conectar, medir o automatizar',
     closingLead:
-      'Si ya tenés un sistema, una planta, un flujo o un caso con varios actores, podemos hablar de cómo atacarlo.',
+      'Si ya tenés un sistema, una planta o un flujo que conectar, medir o automatizar de forma segura, podemos hablar de cómo atacarlo.',
     closingCta: 'Ir a contacto',
   },
   about: {
     metaTitle: 'Nosotros | Appico',
     metaDescription:
-      'Qué es Appico, qué significa Evolving Labs y cómo se relacionan Synapse, Mind, Sense, Flow y Chain.',
+      'Qué es Appico, qué significa Evolving Labs y cómo se relacionan Synapse, Mind, Sense y Flow.',
     heading: 'Un laboratorio que evoluciona soluciones',
     intro:
       'Appico es una consultora de desarrollo de software a medida. Trabajamos con empresas que necesitan sistemas hechos a su medida — no un producto de estantería disfrazado de proyecto.',
     labsHeading: 'Evolving Labs',
     labsBody:
       '“Evolving Labs” es la forma en que nos vemos: un laboratorio que itera, conecta disciplinas y adapta la solución al problema real. No somos una fábrica de entregables genéricos; cada encargo entra, se analiza y evoluciona con el negocio.',
-    linesHeading: 'Cinco líneas, la misma compañía',
+    linesHeading: 'Cuatro líneas, la misma compañía',
     linesLead:
-      'Synapse, Mind, Sense, Flow y Chain no son etapas de un proceso ni marcas aparte. Son áreas paralelas del mismo laboratorio: integración, IA, mundo físico, flujos y blockchain. Un cliente puede necesitar una sola — o varias que se refuerzan entre sí.',
+      'Synapse, Mind, Sense y Flow no son etapas de un proceso ni marcas aparte. Son áreas paralelas del mismo laboratorio: integración, IA, mundo físico y flujos, todas con la seguridad incluida desde el diseño. Un cliente puede necesitar una sola — o varias que se refuerzan entre sí.',
     ctaHeading: '¿Empezamos por una línea?',
     ctaLead: 'Contanos el contexto. Te orientamos a la línea que mejor encaja.',
     ctaLabel: 'Contactanos',
   },
   contact: {
     metaTitle: 'Contacto | Appico',
-    metaDescription: 'Escribinos para hablar de Synapse, Mind, Sense, Flow o Chain.',
+    metaDescription: 'Escribinos para hablar de Synapse, Mind, Sense o Flow.',
     heading: 'Contacto',
     lead:
       'Contanos el contexto y la línea que te interesa (si ya la sabés). Respondemos a consultas sobre software a medida.',
@@ -554,7 +524,7 @@ const en: Dictionary = {
   meta: {
     siteName: 'Appico',
     defaultDescription:
-      'Appico is Evolving Labs: custom software across integration, AI, physical processes, workflows, and blockchain.',
+      'Appico is Evolving Labs: secure custom software across integration, AI, physical processes, and workflows.',
   },
   nav: {
     home: 'Home',
@@ -570,42 +540,42 @@ const en: Dictionary = {
   home: {
     metaTitle: 'Appico — Evolving Labs',
     metaDescription:
-      'Custom software consultancy. Five lines: Synapse, Mind, Sense, Flow, and Chain. Evolving Labs.',
+      'Custom software consultancy. Four lines: Synapse, Mind, Sense, and Flow, with security built into all of them. Evolving Labs.',
     brand: 'Appico',
     tagline: 'Evolving Labs',
     lead:
       'A custom-software lab. We evolve solutions for different kinds of business — we do not mass-produce generic projects.',
     ctaPrimary: 'Contact us',
     ctaSecondary: 'See lines',
-    linesHeading: 'Five lines, one lab',
+    linesHeading: 'Four lines, one lab',
     linesLead:
-      'Each line has its focus. All share the same way of working: understand the problem, then build what is needed.',
+      'Each line has its focus. All share the same way of working: understand the problem, then build what is needed, securely.',
     lineCta: 'Learn more',
     closingHeading: 'Tell us what you need to connect, measure, or automate',
     closingLead:
-      'If you already have a system, a plant, a workflow, or a multi-party case, we can talk about how to approach it.',
+      'If you already have a system, a plant, or a workflow to connect, measure, or automate securely, we can talk about how to approach it.',
     closingCta: 'Go to contact',
   },
   about: {
     metaTitle: 'About | Appico',
     metaDescription:
-      'What Appico is, what Evolving Labs means, and how Synapse, Mind, Sense, Flow, and Chain fit together.',
+      'What Appico is, what Evolving Labs means, and how Synapse, Mind, Sense, and Flow fit together.',
     heading: 'A lab that evolves solutions',
     intro:
       'Appico is a custom software development consultancy. We work with companies that need systems built for their context — not shelf products dressed up as projects.',
     labsHeading: 'Evolving Labs',
     labsBody:
       '“Evolving Labs” is how we see ourselves: a lab that iterates, connects disciplines, and adapts the solution to the real problem. We are not a factory of generic deliverables; every engagement is analyzed and evolves with the business.',
-    linesHeading: 'Five lines, one company',
+    linesHeading: 'Four lines, one company',
     linesLead:
-      'Synapse, Mind, Sense, Flow, and Chain are not stages in a sequence or separate brands. They are parallel areas of the same lab: integration, AI, the physical world, workflows, and blockchain. A client may need one — or several that reinforce each other.',
+      'Synapse, Mind, Sense, and Flow are not stages in a sequence or separate brands. They are parallel areas of the same lab: integration, AI, the physical world, and workflows, all with security built in by design. A client may need one — or several that reinforce each other.',
     ctaHeading: 'Start with one line?',
     ctaLead: 'Tell us the context. We will point you to the line that fits best.',
     ctaLabel: 'Contact us',
   },
   contact: {
     metaTitle: 'Contact | Appico',
-    metaDescription: 'Write to us about Synapse, Mind, Sense, Flow, or Chain.',
+    metaDescription: 'Write to us about Synapse, Mind, Sense, or Flow.',
     heading: 'Contact',
     lead:
       'Share the context and the line you care about (if you already know it). We reply to inquiries about custom software.',

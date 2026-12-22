@@ -13,6 +13,12 @@ export default defineConfig({
 
   site: 'https://appico.net',
 
+  // La línea Chain se dio de baja: las URLs viejas redirigen al inicio.
+  redirects: {
+    '/chain': '/',
+    '/en/chain': '/en/',
+  },
+
   i18n: {
     defaultLocale: 'es',
     locales: ['es', 'en'],
