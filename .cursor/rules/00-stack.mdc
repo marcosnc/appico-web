@@ -12,14 +12,20 @@ No sobre-ingenierices: si algo se puede resolver con HTML/CSS simple, no introdu
 
 ## Stack obligatorio
 
-- **Framework**: Astro (output estático, `output: 'static'` en `astro.config.mjs`).
-- **Lenguaje**: TypeScript en todo el proyecto. Nunca generes archivos `.js` sueltos ni `.jsx`;
+- **Framework**: Astro 7 (output estático, `output: 'static'` en `astro.config.mjs`).
+  Node.js ≥ 22.23.4 (ver `.nvmrc`).
+- **Lenguaje**: TypeScript 6 en todo el proyecto. Nunca generes archivos `.js` sueltos ni `.jsx`;
   siempre `.ts` / `.tsx`. No uses `any` salvo justificación explícita en comentario.
-- **Estilos**: Tailwind CSS. No escribas CSS plano salvo casos muy puntuales (ej. `@font-face`,
-  keyframes complejos) y en ese caso ponlo en `src/styles/global.css`.
-- **Interactividad puntual (islands)**: React o Svelte, SOLO cuando el componente realmente
+  Typecheck con `astro check` (`typescript@7` todavía no es compatible con ese CLI).
+- **Estilos**: Tailwind CSS v4 vía `@tailwindcss/vite`. Tokens en `src/styles/global.css`
+  (`@theme`), no en `tailwind.config.mjs`. No escribas CSS plano salvo casos muy puntuales
+  (ej. keyframes complejos) y en ese caso ponlo en `src/styles/global.css`.
+- **Fuentes**: Astro Fonts API (`fonts` en config + `<Font />` en el Layout). Self-host;
+  no cargues Google Fonts con un `<link>` a `fonts.googleapis.com`.
+- **Interactividad puntual (islands)**: Preact, SOLO cuando el componente realmente
   necesita estado o interacción en cliente (menú móvil, carrusel, formulario con validación,
   tabs, acordeones). Todo lo demás debe ser un componente `.astro` (server-rendered, cero JS).
+  No agregues React ni Svelte salvo un caso excepcional justificado.
 - **Hosting**: el sitio debe poder desplegarse tanto en Vercel (deploy estático, sin adapter SSR)
   como en un servidor propio sirviendo el contenido de `dist/` con cualquier servidor
   estático (nginx, Caddy, etc.). No agregues el adapter `@astrojs/vercel` a menos que se pida
@@ -30,8 +36,7 @@ No sobre-ingenierices: si algo se puede resolver con HTML/CSS simple, no introdu
 ```
 src/
   components/        # Componentes .astro reutilizables (Header, Footer, Card, etc.)
-  components/react/  # Islands en React (.tsx) - solo si son necesarias
-  components/svelte/ # Islands en Svelte (.svelte) - solo si son necesarias
+  components/preact/ # Islands en Preact (.tsx) - solo si son necesarias
   layouts/           # Layouts base (Layout.astro, PageLayout.astro)
   pages/             # Rutas del sitio (una página = un archivo)
   styles/            # global.css (imports de Tailwind + estilos globales mínimos)
@@ -42,7 +47,7 @@ public/              # Archivos estáticos servidos tal cual (favicon, robots.tx
 
 ## Convenciones de nombres
 
-- Componentes `.astro`, `.tsx`, `.svelte`: `PascalCase.astro` / `PascalCase.tsx`.
+- Componentes `.astro`, `.tsx`: `PascalCase.astro` / `PascalCase.tsx`.
 - Páginas en `src/pages`: `kebab-case.astro` (reflejan la URL final).
 - Nada de nombres genéricos (`Component1.astro`, `Section.astro`) — el nombre debe describir
   qué es (`HeroSection.astro`, `TeamGrid.astro`, `ContactForm.tsx`).
@@ -57,16 +62,14 @@ public/              # Archivos estáticos servidos tal cual (favicon, robots.tx
   - `client:load` → SOLO si la interacción tiene que estar lista inmediatamente al pintar
     (ej. un menú de navegación que se abre con un click apenas carga la página).
   - Evitá `client:only` salvo que el componente sea imposible de renderizar en servidor.
-- No mezcles React y Svelte para el mismo tipo de componente. Elegí uno como estándar del
-  proyecto (React si el desarrollador tiene más experiencia ahí) y usá el otro solo en casos
-  excepcionales y justificados.
+- El estándar de islands es Preact. No mezcles frameworks de UI en el mismo proyecto.
 
 ## TypeScript
 
 - `strict: true` en `tsconfig.json` (Astro ya lo trae por defecto en `astro/tsconfigs/strict`,
   no lo bajes a `base`).
 - Definí `interface Props { ... }` explícitas en cada componente `.astro` que reciba props.
-- Tipá las props de componentes React/Svelte con interfaces exportadas, no inline gigantes.
+- Tipá las props de componentes Preact con interfaces exportadas, no inline gigantes.
 
 ## Tailwind
 
@@ -74,9 +77,9 @@ public/              # Archivos estáticos servidos tal cual (favicon, robots.tx
   (`sm:`, `md:`, `lg:`) para escalar hacia arriba, nunca al revés.
 - No uses `@apply` para reemplazar clases enteras de componentes; solo para patrones muy
   repetidos (ej. un botón que se repite 10 veces).
-- Configurá el theme (colores, fuentes, spacing) en `tailwind.config.mjs` en vez de usar
-  valores arbitrarios (`bg-[#1a1a1a]`) repetidos por el código. Si un valor arbitrario se
-  usa más de una vez, se convierte en token del theme.
+- Configurá el theme (colores, fuentes, spacing) en `@theme` dentro de `src/styles/global.css`
+  en vez de usar valores arbitrarios (`bg-[#1a1a1a]`) repetidos por el código. Si un valor
+  arbitrario se usa más de una vez, se convierte en token del theme.
 - Respetá el sistema de diseño definido para el proyecto (ver regla de diseño) en vez de
   improvisar colores o tamaños de fuente por componente.
 

@@ -24,9 +24,9 @@
   /* Text on dark brand panels (footer) — stable across themes */
   --color-on-inverse: #eef5f5;
 
-  /* --- Typography --- */
-  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
-  --font-body: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  /* --- Typography (families loaded via Astro Fonts API) --- */
+  --font-display: var(--font-space-grotesk);
+  --font-body: var(--font-ibm-plex-sans);
 
   --breakpoint-3xl: 120rem;
 }
@@ -110,6 +110,88 @@ html.dark .hero-atmosphere {
   transform-origin: center;
   transform-box: fill-box;
 }
+
+/* data-growth evita style="" inline, incompatible con CSP estricta */
+.logo-shard[data-growth="0"] { --gi: 0; }
+.logo-shard[data-growth="1"] { --gi: 1; }
+.logo-shard[data-growth="2"] { --gi: 2; }
+.logo-shard[data-growth="3"] { --gi: 3; }
+.logo-shard[data-growth="4"] { --gi: 4; }
+.logo-shard[data-growth="5"] { --gi: 5; }
+.logo-shard[data-growth="6"] { --gi: 6; }
+.logo-shard[data-growth="7"] { --gi: 7; }
+.logo-shard[data-growth="8"] { --gi: 8; }
+.logo-shard[data-growth="9"] { --gi: 9; }
+.logo-shard[data-growth="10"] { --gi: 10; }
+.logo-shard[data-growth="11"] { --gi: 11; }
+.logo-shard[data-growth="12"] { --gi: 12; }
+.logo-shard[data-growth="13"] { --gi: 13; }
+.logo-shard[data-growth="14"] { --gi: 14; }
+.logo-shard[data-growth="15"] { --gi: 15; }
+.logo-shard[data-growth="16"] { --gi: 16; }
+.logo-shard[data-growth="17"] { --gi: 17; }
+.logo-shard[data-growth="18"] { --gi: 18; }
+.logo-shard[data-growth="19"] { --gi: 19; }
+.logo-shard[data-growth="20"] { --gi: 20; }
+.logo-shard[data-growth="21"] { --gi: 21; }
+.logo-shard[data-growth="22"] { --gi: 22; }
+.logo-shard[data-growth="23"] { --gi: 23; }
+.logo-shard[data-growth="24"] { --gi: 24; }
+.logo-shard[data-growth="25"] { --gi: 25; }
+.logo-shard[data-growth="26"] { --gi: 26; }
+.logo-shard[data-growth="27"] { --gi: 27; }
+.logo-shard[data-growth="28"] { --gi: 28; }
+.logo-shard[data-growth="29"] { --gi: 29; }
+.logo-shard[data-growth="30"] { --gi: 30; }
+.logo-shard[data-growth="31"] { --gi: 31; }
+.logo-shard[data-growth="32"] { --gi: 32; }
+.logo-shard[data-growth="33"] { --gi: 33; }
+.logo-shard[data-growth="34"] { --gi: 34; }
+.logo-shard[data-growth="35"] { --gi: 35; }
+.logo-shard[data-growth="36"] { --gi: 36; }
+.logo-shard[data-growth="37"] { --gi: 37; }
+.logo-shard[data-growth="38"] { --gi: 38; }
+.logo-shard[data-growth="39"] { --gi: 39; }
+.logo-shard[data-growth="40"] { --gi: 40; }
+.logo-shard[data-growth="41"] { --gi: 41; }
+.logo-shard[data-growth="42"] { --gi: 42; }
+.logo-shard[data-growth="43"] { --gi: 43; }
+.logo-shard[data-growth="44"] { --gi: 44; }
+.logo-shard[data-growth="45"] { --gi: 45; }
+.logo-shard[data-growth="46"] { --gi: 46; }
+.logo-shard[data-growth="47"] { --gi: 47; }
+.logo-shard[data-growth="48"] { --gi: 48; }
+.logo-shard[data-growth="49"] { --gi: 49; }
+.logo-shard[data-growth="50"] { --gi: 50; }
+.logo-shard[data-growth="51"] { --gi: 51; }
+.logo-shard[data-growth="52"] { --gi: 52; }
+.logo-shard[data-growth="53"] { --gi: 53; }
+.logo-shard[data-growth="54"] { --gi: 54; }
+.logo-shard[data-growth="55"] { --gi: 55; }
+.logo-shard[data-growth="56"] { --gi: 56; }
+.logo-shard[data-growth="57"] { --gi: 57; }
+.logo-shard[data-growth="58"] { --gi: 58; }
+.logo-shard[data-growth="59"] { --gi: 59; }
+.logo-shard[data-growth="60"] { --gi: 60; }
+.logo-shard[data-growth="61"] { --gi: 61; }
+.logo-shard[data-growth="62"] { --gi: 62; }
+.logo-shard[data-growth="63"] { --gi: 63; }
+.logo-shard[data-growth="64"] { --gi: 64; }
+.logo-shard[data-growth="65"] { --gi: 65; }
+.logo-shard[data-growth="66"] { --gi: 66; }
+.logo-shard[data-growth="67"] { --gi: 67; }
+.logo-shard[data-growth="68"] { --gi: 68; }
+.logo-shard[data-growth="69"] { --gi: 69; }
+.logo-shard[data-growth="70"] { --gi: 70; }
+.logo-shard[data-growth="71"] { --gi: 71; }
+.logo-shard[data-growth="72"] { --gi: 72; }
+.logo-shard[data-growth="73"] { --gi: 73; }
+.logo-shard[data-growth="74"] { --gi: 74; }
+.logo-shard[data-growth="75"] { --gi: 75; }
+.logo-shard[data-growth="76"] { --gi: 76; }
+.logo-shard[data-growth="77"] { --gi: 77; }
+.logo-shard[data-growth="78"] { --gi: 78; }
+.logo-shard[data-growth="79"] { --gi: 79; }
 
 @keyframes logo-shard-in {
   0% {

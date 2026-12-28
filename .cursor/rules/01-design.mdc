@@ -1,6 +1,6 @@
 ---
 description: Principios de diseño visual para componentes y estilos del sitio
-globs: ["**/*.astro", "**/*.tsx", "**/*.svelte", "**/*.css", "tailwind.config.*"]
+globs: ["**/*.astro", "**/*.tsx", "**/*.css"]
 alwaysApply: false
 ---
 
@@ -11,7 +11,7 @@ componentes visuales nuevos (hero, secciones, cards), definí (o respetá si ya 
 sistema de diseño concreto para esta empresa: paleta con 4-6 colores nombrados en hex,
 tipografía (una fuente display + una de texto, usadas con consistencia), y un layout
 concept propio. Todo color y tamaño de fuente debe salir de ese sistema (definido en
-`tailwind.config.mjs`), no improvisado componente a componente.
+`@theme` de `src/styles/global.css`), no improvisado componente a componente.
 
 ## Evitá los defaults típicos de diseño generado por IA
 
@@ -47,7 +47,7 @@ camino de menor resistencia.
 
 - ¿Funciona bien en mobile (375px) sin scroll horizontal ni texto cortado?
 - ¿El foco de teclado es visible y sigue un orden lógico?
-- ¿Los colores y tipografías usados están definidos en `tailwind.config.mjs` (no valores
-  arbitrarios sueltos)?
+- ¿Los colores y tipografías usados están definidos en `@theme` de `src/styles/global.css`
+  (no valores arbitrarios sueltos)?
 - ¿Se ve distinto a "cualquier landing genérica" o hay al menos una decisión de diseño
   específica de esta empresa?

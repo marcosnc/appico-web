@@ -1,10 +1,13 @@
 # Appico — Evolving Labs
 
-Sitio corporativo estático (Astro + Tailwind). Español (raíz) e inglés (`/en/`).
+Sitio corporativo estático (Astro 7 + Tailwind CSS 4 + Preact). Español (raíz) e inglés (`/en/`).
+
+Requiere Node.js ≥ 22.23.4 (ver `.nvmrc`).
 
 ## Desarrollo
 
 ```bash
+nvm use
 npm install
 npm run dev
 ```
@@ -15,6 +18,8 @@ npm run dev
 npm run build
 npm run preview
 ```
+
+`npm run build` corre `astro check` y después `astro build`.
 
 La salida queda en `dist/` (hosteable en Vercel estático o cualquier servidor de archivos).
 

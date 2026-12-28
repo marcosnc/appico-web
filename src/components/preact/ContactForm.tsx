@@ -1,4 +1,5 @@
-import { useState, type FormEvent } from 'react';
+import { useState } from 'preact/hooks';
+import type { TargetedSubmitEvent } from 'preact';
 import type { BusinessLineSlug } from '../../i18n/paths';
 
 const WEB3FORMS_ENDPOINT = 'https://api.web3forms.com/submit';
@@ -65,7 +66,7 @@ export default function ContactForm({
     return Object.keys(next).length === 0;
   }
 
-  async function onSubmit(event: FormEvent<HTMLFormElement>) {
+  async function onSubmit(event: TargetedSubmitEvent<HTMLFormElement>) {
     event.preventDefault();
     if (!validate()) return;
 
@@ -121,95 +122,95 @@ export default function ContactForm({
   const labelClass = 'block text-sm font-medium text-brand-navy';
 
   return (
-    <form onSubmit={onSubmit} className="space-y-5" noValidate>
+    <form onSubmit={onSubmit} class="space-y-5" noValidate>
       {/* Web3Forms spam honeypot — must stay hidden */}
       <input
         type="checkbox"
         name="botcheck"
-        className="hidden"
+        class="hidden"
         tabIndex={-1}
         autoComplete="off"
         checked={botcheck}
-        onChange={(e) => setBotcheck(e.target.checked)}
+        onChange={(e) => setBotcheck(e.currentTarget.checked)}
         aria-hidden="true"
       />
 
       <div>
-        <label htmlFor="contact-name" className={labelClass}>
-          {labels.name} <span className="text-brand-teal">*</span>
+        <label htmlFor="contact-name" class={labelClass}>
+          {labels.name} <span class="text-brand-teal">*</span>
         </label>
         <input
           id="contact-name"
           name="name"
           type="text"
           autoComplete="name"
-          className={fieldClass}
+          class={fieldClass}
           value={name}
-          onChange={(e) => setName(e.target.value)}
+          onInput={(e) => setName(e.currentTarget.value)}
           aria-invalid={Boolean(errors.name)}
           aria-describedby={errors.name ? 'contact-name-error' : undefined}
         />
         {errors.name && (
-          <p id="contact-name-error" className="mt-1 text-sm text-danger" role="alert">
+          <p id="contact-name-error" class="mt-1 text-sm text-danger" role="alert">
             {errors.name}
           </p>
         )}
       </div>
 
       <div>
-        <label htmlFor="contact-email" className={labelClass}>
-          {labels.email} <span className="text-brand-teal">*</span>
+        <label htmlFor="contact-email" class={labelClass}>
+          {labels.email} <span class="text-brand-teal">*</span>
         </label>
         <input
           id="contact-email"
           name="email"
           type="email"
           autoComplete="email"
-          className={fieldClass}
+          class={fieldClass}
           value={email}
-          onChange={(e) => setEmail(e.target.value)}
+          onInput={(e) => setEmail(e.currentTarget.value)}
           aria-invalid={Boolean(errors.email)}
           aria-describedby={errors.email ? 'contact-email-error' : undefined}
         />
         {errors.email && (
-          <p id="contact-email-error" className="mt-1 text-sm text-danger" role="alert">
+          <p id="contact-email-error" class="mt-1 text-sm text-danger" role="alert">
             {errors.email}
           </p>
         )}
       </div>
 
       <div>
-        <label htmlFor="contact-company" className={labelClass}>
-          {labels.company} <span className="text-brand-teal">*</span>
+        <label htmlFor="contact-company" class={labelClass}>
+          {labels.company} <span class="text-brand-teal">*</span>
         </label>
         <input
           id="contact-company"
           name="company"
           type="text"
           autoComplete="organization"
-          className={fieldClass}
+          class={fieldClass}
           value={company}
-          onChange={(e) => setCompany(e.target.value)}
+          onInput={(e) => setCompany(e.currentTarget.value)}
           aria-invalid={Boolean(errors.company)}
           aria-describedby={errors.company ? 'contact-company-error' : undefined}
         />
         {errors.company && (
-          <p id="contact-company-error" className="mt-1 text-sm text-danger" role="alert">
+          <p id="contact-company-error" class="mt-1 text-sm text-danger" role="alert">
             {errors.company}
           </p>
         )}
       </div>
 
       <div>
-        <label htmlFor="contact-line" className={labelClass}>
+        <label htmlFor="contact-line" class={labelClass}>
           {labels.line}
         </label>
         <select
           id="contact-line"
           name="line"
-          className={fieldClass}
+          class={fieldClass}
           value={line}
-          onChange={(e) => setLine(e.target.value)}
+          onChange={(e) => setLine(e.currentTarget.value)}
         >
           <option value="">{labels.linePlaceholder}</option>
           {lines.map((option) => (
@@ -221,21 +222,21 @@ export default function ContactForm({
       </div>
 
       <div>
-        <label htmlFor="contact-message" className={labelClass}>
-          {labels.message} <span className="text-brand-teal">*</span>
+        <label htmlFor="contact-message" class={labelClass}>
+          {labels.message} <span class="text-brand-teal">*</span>
         </label>
         <textarea
           id="contact-message"
           name="message"
           rows={5}
-          className={fieldClass}
+          class={fieldClass}
           value={message}
-          onChange={(e) => setMessage(e.target.value)}
+          onInput={(e) => setMessage(e.currentTarget.value)}
           aria-invalid={Boolean(errors.message)}
           aria-describedby={errors.message ? 'contact-message-error' : undefined}
         />
         {errors.message && (
-          <p id="contact-message-error" className="mt-1 text-sm text-danger" role="alert">
+          <p id="contact-message-error" class="mt-1 text-sm text-danger" role="alert">
             {errors.message}
           </p>
         )}
@@ -244,18 +245,18 @@ export default function ContactForm({
       <button
         type="submit"
         disabled={status === 'sending'}
-        className="inline-flex items-center justify-center rounded-sm bg-brand-navy px-5 py-2.5 text-sm font-semibold text-surface transition-colors hover:bg-brand-teal disabled:opacity-60"
+        class="inline-flex items-center justify-center rounded-sm bg-brand-navy px-5 py-2.5 text-sm font-semibold text-surface transition-colors hover:bg-brand-teal disabled:opacity-60"
       >
         {status === 'sending' ? labels.sending : labels.submit}
       </button>
 
       {status === 'success' && (
-        <p className="text-sm text-brand-teal" role="status">
+        <p class="text-sm text-brand-teal" role="status">
           {labels.success}
         </p>
       )}
       {status === 'error' && (
-        <p className="text-sm text-danger" role="alert">
+        <p class="text-sm text-danger" role="alert">
           {labels.error}
         </p>
       )}
